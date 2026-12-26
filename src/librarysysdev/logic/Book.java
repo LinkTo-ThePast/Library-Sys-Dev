@@ -5,6 +5,6 @@ public class Book {
     private String publisher;
     private String genre;
     private String isbn;
-    private int release_year;
-    private int stock_in_system;
+    private int releaseYear;
+    private int stock;
 }
