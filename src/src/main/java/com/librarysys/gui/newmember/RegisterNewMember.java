@@ -109,7 +109,7 @@ public class RegisterNewMember extends javax.swing.JFrame {
         userPersonalNameLabel.setBackground(new java.awt.Color(241, 191, 152));
         userPersonalNameLabel.setFont(new java.awt.Font("MS UI Gothic", 0, 18)); // NOI18N
         userPersonalNameLabel.setForeground(new java.awt.Color(0, 0, 0));
-        userPersonalNameLabel.setText("Given name(s):");
+        userPersonalNameLabel.setText("Nombre:");
 
         txtLastName.setBackground(new java.awt.Color(241, 191, 152));
         txtLastName.setForeground(new java.awt.Color(0, 0, 0));
@@ -122,12 +122,12 @@ public class RegisterNewMember extends javax.swing.JFrame {
         userLastNameLabel.setBackground(new java.awt.Color(241, 191, 152));
         userLastNameLabel.setFont(new java.awt.Font("MS UI Gothic", 0, 18)); // NOI18N
         userLastNameLabel.setForeground(new java.awt.Color(0, 0, 0));
-        userLastNameLabel.setText("Last name:");
+        userLastNameLabel.setText("Apellidos:");
 
         registerBtn.setBackground(new java.awt.Color(255, 255, 102));
         registerBtn.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         registerBtn.setForeground(new java.awt.Color(0, 0, 0));
-        registerBtn.setText("Register");
+        registerBtn.setText("Registrar");
         registerBtn.setBorder(javax.swing.BorderFactory.createEtchedBorder());
         registerBtn.setCursor(new java.awt.Cursor(java.awt.Cursor.TEXT_CURSOR));
         registerBtn.addActionListener(new java.awt.event.ActionListener() {
@@ -141,12 +141,12 @@ public class RegisterNewMember extends javax.swing.JFrame {
         userAgeLabel.setBackground(new java.awt.Color(241, 191, 152));
         userAgeLabel.setFont(new java.awt.Font("MS UI Gothic", 0, 18)); // NOI18N
         userAgeLabel.setForeground(new java.awt.Color(0, 0, 0));
-        userAgeLabel.setText("Age");
+        userAgeLabel.setText("Edad:");
 
         userEmailLabel.setBackground(new java.awt.Color(241, 191, 152));
         userEmailLabel.setFont(new java.awt.Font("MS UI Gothic", 0, 18)); // NOI18N
         userEmailLabel.setForeground(new java.awt.Color(0, 0, 0));
-        userEmailLabel.setText("Email:");
+        userEmailLabel.setText("Correo electrónico:");
 
         txtFirstName.setBackground(new java.awt.Color(241, 191, 152));
         txtFirstName.setForeground(new java.awt.Color(0, 0, 0));
@@ -175,12 +175,12 @@ public class RegisterNewMember extends javax.swing.JFrame {
         userPhoneNumberLabel.setBackground(new java.awt.Color(241, 191, 152));
         userPhoneNumberLabel.setFont(new java.awt.Font("MS UI Gothic", 0, 18)); // NOI18N
         userPhoneNumberLabel.setForeground(new java.awt.Color(0, 0, 0));
-        userPhoneNumberLabel.setText("Phone number");
+        userPhoneNumberLabel.setText("Número de celular:");
 
         userMembershipTypeLabel.setBackground(new java.awt.Color(241, 191, 152));
         userMembershipTypeLabel.setFont(new java.awt.Font("MS UI Gothic", 0, 18)); // NOI18N
         userMembershipTypeLabel.setForeground(new java.awt.Color(0, 0, 0));
-        userMembershipTypeLabel.setText("Membership type");
+        userMembershipTypeLabel.setText("Tipo de membresía:");
 
         txtPhoneNumber.setBackground(new java.awt.Color(241, 191, 152));
         txtPhoneNumber.setForeground(new java.awt.Color(0, 0, 0));
@@ -211,11 +211,6 @@ public class RegisterNewMember extends javax.swing.JFrame {
                                 .addComponent(txtEmail, javax.swing.GroupLayout.PREFERRED_SIZE, 197, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addGap(18, 18, 18)
                                 .addComponent(emailText))
-                            .addComponent(userEmailLabel, javax.swing.GroupLayout.PREFERRED_SIZE, 121, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addGroup(loginViewLayout.createSequentialGroup()
-                                .addComponent(txtAge, javax.swing.GroupLayout.PREFERRED_SIZE, 197, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                .addGap(18, 18, 18)
-                                .addComponent(ageError))
                             .addComponent(userPersonalNameLabel, javax.swing.GroupLayout.PREFERRED_SIZE, 143, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addGroup(loginViewLayout.createSequentialGroup()
                                 .addComponent(txtFirstName, javax.swing.GroupLayout.PREFERRED_SIZE, 197, javax.swing.GroupLayout.PREFERRED_SIZE)
@@ -224,21 +219,29 @@ public class RegisterNewMember extends javax.swing.JFrame {
                             .addGroup(loginViewLayout.createSequentialGroup()
                                 .addComponent(txtLastName, javax.swing.GroupLayout.PREFERRED_SIZE, 197, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addGap(18, 18, 18)
-                                .addComponent(lastNameError))))
-                    .addGroup(loginViewLayout.createSequentialGroup()
-                        .addGap(295, 295, 295)
-                        .addComponent(registerBtn, javax.swing.GroupLayout.PREFERRED_SIZE, 113, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 60, Short.MAX_VALUE)
-                .addGroup(loginViewLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                    .addComponent(userPhoneNumberLabel, javax.swing.GroupLayout.PREFERRED_SIZE, 143, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(userMembershipTypeLabel, javax.swing.GroupLayout.PREFERRED_SIZE, 143, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(txtPhoneNumber)
-                    .addGroup(loginViewLayout.createSequentialGroup()
-                        .addGap(22, 22, 22)
-                        .addComponent(iconLoginView)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(registerMemberBookIcon))
-                    .addComponent(txtMembershipType, 0, 177, Short.MAX_VALUE))
+                                .addComponent(lastNameError))
+                            .addGroup(loginViewLayout.createSequentialGroup()
+                                .addGroup(loginViewLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
+                                    .addComponent(userEmailLabel, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                    .addComponent(txtAge, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, 197, Short.MAX_VALUE))
+                                .addGap(18, 18, 18)
+                                .addComponent(ageError)))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 210, Short.MAX_VALUE)
+                        .addGroup(loginViewLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                            .addComponent(txtPhoneNumber)
+                            .addComponent(txtMembershipType, 0, 177, Short.MAX_VALUE)
+                            .addComponent(userPhoneNumberLabel, javax.swing.GroupLayout.PREFERRED_SIZE, 166, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(userMembershipTypeLabel, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)))
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, loginViewLayout.createSequentialGroup()
+                        .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addGroup(loginViewLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, loginViewLayout.createSequentialGroup()
+                                .addComponent(registerMemberBookIcon)
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                                .addComponent(iconLoginView))
+                            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, loginViewLayout.createSequentialGroup()
+                                .addComponent(registerBtn, javax.swing.GroupLayout.PREFERRED_SIZE, 450, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addGap(37, 37, 37)))))
                 .addGap(18, 18, 18)
                 .addComponent(phoneError)
                 .addGap(53, 53, 53))
@@ -260,25 +263,21 @@ public class RegisterNewMember extends javax.swing.JFrame {
                         .addGroup(loginViewLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                             .addComponent(txtFirstName, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addComponent(firstNameError))))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addGroup(loginViewLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(loginViewLayout.createSequentialGroup()
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                        .addComponent(registerBtn)
-                        .addGap(75, 75, 75))
+                        .addComponent(userMembershipTypeLabel)
+                        .addGap(18, 18, 18)
+                        .addComponent(txtMembershipType, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                     .addGroup(loginViewLayout.createSequentialGroup()
+                        .addComponent(userLastNameLabel)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                        .addGroup(loginViewLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                            .addGroup(loginViewLayout.createSequentialGroup()
-                                .addComponent(userMembershipTypeLabel)
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                                .addComponent(txtMembershipType, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                            .addGroup(loginViewLayout.createSequentialGroup()
-                                .addComponent(userLastNameLabel)
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                                .addGroup(loginViewLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                                    .addComponent(txtLastName, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                    .addComponent(lastNameError))))
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addGroup(loginViewLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(txtLastName, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(lastNameError))))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addGroup(loginViewLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(loginViewLayout.createSequentialGroup()
                         .addComponent(userAgeLabel)
                         .addGroup(loginViewLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addGroup(loginViewLayout.createSequentialGroup()
@@ -286,19 +285,19 @@ public class RegisterNewMember extends javax.swing.JFrame {
                                 .addComponent(iconLoginView, javax.swing.GroupLayout.PREFERRED_SIZE, 157, javax.swing.GroupLayout.PREFERRED_SIZE))
                             .addGroup(loginViewLayout.createSequentialGroup()
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                                .addGroup(loginViewLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                    .addComponent(registerMemberBookIcon)
-                                    .addGroup(loginViewLayout.createSequentialGroup()
-                                        .addGroup(loginViewLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                                            .addComponent(txtAge, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                            .addComponent(ageError))
-                                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                                        .addComponent(userEmailLabel)
-                                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                                        .addGroup(loginViewLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                                            .addComponent(txtEmail, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                            .addComponent(emailText))))))
-                        .addContainerGap(146, Short.MAX_VALUE))))
+                                .addGroup(loginViewLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                                    .addComponent(txtAge, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                    .addComponent(ageError))
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                                .addComponent(userEmailLabel)
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                                .addGroup(loginViewLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                                    .addComponent(txtEmail, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                    .addComponent(emailText)))))
+                    .addComponent(registerMemberBookIcon))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 9, Short.MAX_VALUE)
+                .addComponent(registerBtn, javax.swing.GroupLayout.PREFERRED_SIZE, 74, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(63, 63, 63))
         );
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
