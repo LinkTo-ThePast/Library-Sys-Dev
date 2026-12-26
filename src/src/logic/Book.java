@@ -1,4 +1,4 @@
-package librarysysdev.logic;
+package src.logic;
 
 public class Book {
     private int id;

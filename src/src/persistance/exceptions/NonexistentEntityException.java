@@ -1,4 +1,4 @@
-package librarysysdev.persistance.exceptions;
+package src.persistance.exceptions;
 
 public class NonexistentEntityException extends Exception {
     public NonexistentEntityException(String message, Throwable cause) {

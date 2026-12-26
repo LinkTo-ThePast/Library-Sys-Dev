@@ -1,4 +1,4 @@
-package librarysysdev.logic.validation;
+package src.logic.validation;
 
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;

@@ -1,11 +1,11 @@
-package librarysysdev.logic;
+package src.logic;
 
 import java.util.HashMap;
 import java.util.Map;
-import librarysysdev.logic.validation.AgeValidator;
-import librarysysdev.logic.validation.EmailValidator;
-import librarysysdev.logic.validation.NameValidator;
-import librarysysdev.logic.validation.PhoneNumberValidator;
+import src.logic.validation.AgeValidator;
+import src.logic.validation.EmailValidator;
+import src.logic.validation.NameValidator;
+import src.logic.validation.PhoneNumberValidator;
 
 
 

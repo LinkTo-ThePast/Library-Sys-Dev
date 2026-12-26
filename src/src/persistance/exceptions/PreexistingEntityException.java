@@ -1,4 +1,4 @@
-package librarysysdev.persistance.exceptions;
+package src.persistance.exceptions;
 
 public class PreexistingEntityException extends Exception {
     public PreexistingEntityException(String message, Throwable cause) {

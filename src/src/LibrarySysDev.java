@@ -1,9 +1,9 @@
 
-package librarysysdev;
+package src;
 
 
-import librarysysdev.GUI.login.LoginView;
-import librarysysdev.GUI.registerNewMember.RegisterNewMember;
+import src.GUI.login.LoginView;
+import src.main.java.com.librarysys.gui.newmember.RegisterNewMember;
 
 
 public class LibrarySysDev {

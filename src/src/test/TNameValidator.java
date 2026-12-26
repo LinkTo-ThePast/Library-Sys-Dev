@@ -1,6 +1,6 @@
-package librarysysdev.test;
+package src.test;
 
-import librarysysdev.logic.validation.NameValidator;
+import src.logic.validation.NameValidator;
 
 public class TNameValidator {
   public boolean isNameValid(String firstName) {

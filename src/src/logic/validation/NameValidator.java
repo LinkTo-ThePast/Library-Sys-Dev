@@ -1,4 +1,4 @@
-package librarysysdev.logic.validation;
+package src.logic.validation;
 
 public class NameValidator implements IValidator<String> {
   

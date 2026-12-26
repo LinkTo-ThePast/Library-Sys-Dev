@@ -1,5 +1,5 @@
 
-package librarysysdev.logic.validation;
+package src.logic.validation;
 
 
 public interface IValidator<T> {
